@@ -77,6 +77,8 @@ included here.
 2. Unzip it and put the `spatula-hd` folder inside the port's `mods` folder.
 3. Turn on **Spatula Reforged HD** on the Mods page, then restart the game. It works alongside other mods.
 
+The next version of the port's launcher can install it for you: **Browse mods**, then **HD texture packs**.
+
 ## Credits
 
 - **Joey Ballentine**, whose [BFBB HD Texture Pack](https://github.com/JoeyBallentine/bfbb-hd-texture-pack)
