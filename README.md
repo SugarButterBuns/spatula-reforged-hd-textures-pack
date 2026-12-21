@@ -12,11 +12,14 @@ Version 1.0 by SugarButterBuns, with Joey Ballentine's HD Texture Pack as the ba
 
 There are two editions with the same pictures. Pick one:
 
-- **[PNG edition (about 670 MB)](https://github.com/SugarButterBuns/spatula-reforged-hd-textures-pack/releases/latest/download/Spatula-Reforged-HD-Textures-Pack.zip)**: works with every
+**For the highest quality, get the PNG edition.** Its textures are stored exactly as they were made. The DDS
+edition is compressed to save memory: the difference is very hard to see, but it is not lossless.
+
+- **[PNG edition, highest quality (about 670 MB)](https://github.com/SugarButterBuns/spatula-reforged-hd-textures-pack/releases/latest/download/Spatula-Reforged-HD-Textures-Pack.zip)**: works with every
   version of Spatula Reforged. This is the one the port's launcher installs.
 - **[DDS edition (about 710 MB)](https://github.com/SugarButterBuns/spatula-reforged-hd-textures-pack/releases/latest/download/Spatula-Reforged-HD-Textures-Pack-DDS.zip)**: the same textures
   as BC7 DDS files with their mipmaps. They stay compressed on the graphics card, so they use about a
-  quarter of the video memory, with no difference you can see in play. Needs a Spatula Reforged build
+  quarter of the video memory, with almost no visible difference. Needs a Spatula Reforged build
   newer than Alpha 0.5.0.
 
 ![Downtown Bikini Bottom with the pack](images/scene-stock-downtown.jpg)
@@ -90,13 +93,18 @@ included here.
 
 ### Which edition?
 
-Both have the same 2,652 textures at the same size. The PNG edition is the safe choice and works with any
-version of the port. The DDS edition needs much less memory: in Jellyfish Fields, at 4K, the
-game used about 310 MB instead of 730 MB with D3D11, 430 MB instead of 810 MB with Vulkan, and 250 MB
-instead of 570 MB with D3D9. On D3D11, Vulkan and OpenGL 4.2 the textures stay in BC7; on D3D9 the game
-turns them into DXT as it loads them, which keeps the saving.
+Both have the same 2,652 textures at the same size.
 
-The next version of the port's launcher can install it for you: **Browse mods**, then **HD texture packs**.
+- **The PNG edition is the highest quality.** Every pixel is exactly as it was made, and it works with any
+  version of the port.
+- **The DDS edition saves memory.** It uses BC7 compression, which loses a tiny amount of detail; you would
+  have to look very closely to see it. In Jellyfish Fields, at 4K, the game used about 310 MB instead of
+  730 MB with D3D11, 430 MB instead of 810 MB with Vulkan, and 250 MB instead of 570 MB with D3D9. On D3D11,
+  Vulkan and OpenGL 4.2 the textures stay in BC7; on D3D9 the game converts them to DXT as it loads them,
+  which keeps the saving but loses a little more detail. Pick it for a graphics card with little video
+  memory.
+
+The next version of the port's launcher can install the PNG edition for you: **Browse mods**, then **HD texture packs**.
 
 ## Credits
 
