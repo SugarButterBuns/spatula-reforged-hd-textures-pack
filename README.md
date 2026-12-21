@@ -8,7 +8,16 @@ game and 1,035 that only Deluxe has.
 
 Version 1.0 by SugarButterBuns, with Joey Ballentine's HD Texture Pack as the base.
 
-### [Download version 1.0 (about 670 MB)](https://github.com/SugarButterBuns/spatula-reforged-hd-textures-pack/releases/latest)
+### Download version 1.0
+
+There are two editions with the same pictures. Pick one:
+
+- **[PNG edition (about 670 MB)](https://github.com/SugarButterBuns/spatula-reforged-hd-textures-pack/releases/latest/download/Spatula-Reforged-HD-Textures-Pack.zip)**: works with every
+  version of Spatula Reforged. This is the one the port's launcher installs.
+- **[DDS edition (about 710 MB)](https://github.com/SugarButterBuns/spatula-reforged-hd-textures-pack/releases/latest/download/Spatula-Reforged-HD-Textures-Pack-DDS.zip)**: the same textures
+  as BC7 DDS files with their mipmaps. They stay compressed on the graphics card, so they use about a
+  quarter of the video memory, with no difference you can see in play. Needs a Spatula Reforged build
+  newer than Alpha 0.5.0.
 
 ![Downtown Bikini Bottom with the pack](images/scene-stock-downtown.jpg)
 
@@ -73,9 +82,19 @@ The pack is made for **Spatula Reforged**, a PC port that is still in testing, a
 there. You need your own copy of the game. For Deluxe's textures you also need the Deluxe mod; it is not
 included here.
 
-1. Download the zip from the [releases page](https://github.com/SugarButterBuns/spatula-reforged-hd-textures-pack/releases/latest).
-2. Unzip it and put the `spatula-hd` folder inside the port's `mods` folder.
-3. Turn on **Spatula Reforged HD** on the Mods page, then restart the game. It works alongside other mods.
+1. Download one of the two zips from the [releases page](https://github.com/SugarButterBuns/spatula-reforged-hd-textures-pack/releases/latest).
+2. Unzip it and put its folder inside the port's `mods` folder: `spatula-hd` for the PNG edition,
+   `spatula-hd-dds` for the DDS edition.
+3. Turn on **Spatula Reforged HD** (or **Spatula Reforged HD (DDS)**) on the Mods page, then restart the
+   game. Turn on one edition, not both. It works alongside other mods.
+
+### Which edition?
+
+Both have the same 2,652 textures at the same size. The PNG edition is the safe choice and works with any
+version of the port. The DDS edition needs much less memory: in Jellyfish Fields, at 4K, the
+game used about 310 MB instead of 730 MB with D3D11, 430 MB instead of 810 MB with Vulkan, and 250 MB
+instead of 570 MB with D3D9. On D3D11, Vulkan and OpenGL 4.2 the textures stay in BC7; on D3D9 the game
+turns them into DXT as it loads them, which keeps the saving.
 
 The next version of the port's launcher can install it for you: **Browse mods**, then **HD texture packs**.
 
